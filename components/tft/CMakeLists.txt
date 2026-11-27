@@ -1,0 +1,31 @@
+idf_component_register(
+    SRCS
+        "tft.cpp"
+        "lv_font/lv_fonts.c"
+        "lv_font/lv_font_fmt_txt.c"
+        "lv_font/lv_Roboto_Regular_8.c"
+        "lv_font/lv_Roboto_Regular_16.c"
+        "lv_font/lv_Roboto_Regular_24.c"
+        "lv_font/lv_Roboto_Regular_32.c"
+        "lv_font/lv_Roboto_Regular_48.c"
+        "lv_font/lv_Roboto_Regular_64.c"
+        "lv_font/lv_Roboto_Bold_16.c"
+        "lv_font/lv_Roboto_Bold_24.c"
+        "lv_font/lv_Roboto_Bold_32.c"
+        "lv_font/lv_Roboto_Bold_48.c"
+        "lv_font/lv_Roboto_Bold_64.c"
+        "lv_font/lv_Noto_Sans_Medium_8.c"
+        "lv_font/lv_Noto_Sans_Medium_16.c"
+        "lv_font/lv_Noto_Sans_Medium_24.c"
+        "lv_font/lv_Noto_Sans_Medium_32.c"
+        "lv_font/lv_Noto_Sans_Medium_64.c"
+        "lv_font/lv_Noto_Sans_Bold_8.c"
+        "lv_font/lv_Noto_Sans_Bold_16.c"
+        "lv_font/lv_Noto_Sans_Bold_24.c"
+        "lv_font/lv_Noto_Sans_Bold_32.c"
+        "lv_font/lv_Noto_Sans_Bold_64.c"
+    PRIV_REQUIRES
+        esp_driver_spi
+        qrcodegen
+    INCLUDE_DIRS "."
+)

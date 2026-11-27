@@ -1,0 +1,12 @@
+build/
+sdkconfig
+sdkconfig.old
+
+.vscode
+/ap_page/test_index.html
+.DS_Store
+cmake-build-debug/
+.cache
+
+/tools/reports
+/tools/__pycache__

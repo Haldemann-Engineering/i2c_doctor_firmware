@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I2C Doctor Updater</title>
+  <meta name="description" content="FOTA for the I2C Doctor" />
+  <meta name="author" content="Haleng GmbH (Switzerland)" />
+  <link
+    rel="icon"
+    type="image/x-icon"
+    href="data:image/jpeg;base64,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"
+  />
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 380px;
+      margin: 40px auto;
+      padding: 0 16px;
+      background: #111;
+      color: #ddd;
+    }
+    h2 { color: #69f; }
+    b  { color: #fff; }
+    input[type=file] {
+      display: block;
+      margin: 16px 0;
+      width: 100%;
+    }
+    button {
+      background: #69f;
+      color: #000;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      width: 100%;
+    }
+    #status {
+      margin-top: 16px;
+      padding: 8px;
+      border-radius: 4px;
+      min-height: 20px;
+    }
+    progress {
+      width: 100%;
+      height: 18px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h2><u>I2C Doctor Updater</u></h2>
+  <!-- <p>Product ID: <b>{{PRODUCT_ID}}</b></p> -->
+  <p>Firmware: V<b>{{FW_VERSION}}</b></p>
+  <p>To update your device's firmware, select the appropriate binary file (e.g. i2c_doctor_fw_v123.bin) and click the "Flash Firmware" button.</p>
+  <p>Make sure to only use files from a trusted source (e.g. <a href="{{PRODUCT_URL}}" target="_blank">{{PRODUCT_URL}}</a>).</p>
+  <form id="form">
+    <input type="file" id="bin" accept=".bin" required>
+    <button type="submit">Flash Firmware</button>
+  </form>
+  <div id="status"></div>
+  <progress id="progress" value="0" max="100" style="display:none"></progress>
+  <script>
+    document.getElementById('form').onsubmit = function(e) {
+      e.preventDefault();
+      var file = document.getElementById('bin').files[0];
+      if (!file) { return; }
+      var status   = document.getElementById('status');
+      var progress = document.getElementById('progress');
+      progress.style.display = 'block';
+      status.textContent = 'Uploading...';
+      var xhr = new XMLHttpRequest();
+      xhr.open('POST', '/update');
+      xhr.upload.onprogress = function(e) {
+        if (e.lengthComputable) { progress.value = e.loaded / e.total * 100; }
+      };
+      xhr.onload = function() {
+        if (xhr.status === 200) {
+          status.style.color = '#6f6';
+          status.textContent = 'Success! Device rebooting...';
+        } else {
+          status.style.color = '#f66';
+          status.textContent = 'Error: ' + xhr.responseText;
+        }
+      };
+      xhr.onerror = function() {
+        status.style.color = '#f66';
+        status.textContent = 'Connection lost.';
+      };
+      xhr.send(file);
+    };
+  </script>
+</body>
+</html>
