@@ -8,12 +8,12 @@ This repository contains the firmware for the **I²C Doctor** (made by **HALENG*
 
 ## Links
 
-- **Product info:** [i2c-doctor.com](https://i2c-doctor.com)
+- **Website:** [i2c-doctor.com](https://i2c-doctor.com)
 - **Documentation:** [i2c-doctor.com/docs](https://i2c-doctor.com/docs.html)
 - **Downloads:** [i2c-doctor.com/downloads](https://i2c-doctor.com/downloads.html)
-https://i2c-doctor.com/downloads.html
 - **Firmware changelog:** [i2c-doctor.com/changelog_fw](https://i2c-doctor.com/changelog_fw.html)
 - **Building from source:** [BUILD.md](BUILD.md) (for ESP-IDF setup, patch instructions, and `sdkconfig` options)
+- **Community & Support:** [Discord](https://discord.gg/M2CmV2arQ3)
 
 ## Technical notes
 
